@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Practice - Piano Practice Manager</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="/index.html">Library</a>
+    <a href="/schedule.html">Schedule</a>
+  </nav>
+
+  <h1 id="piece-heading">Practice</h1>
+
+  <div class="pdf-viewer-controls">
+    <button id="prev-page">&larr; Prev</button>
+    <span id="page-indicator">Page - / -</span>
+    <button id="next-page">Next &rarr;</button>
+    <button id="toggle-blink">Enable wink page-turn</button>
+    <span id="blink-status">Wink detection off</span>
+  </div>
+
+  <div id="pdf-canvas-wrap">
+    <canvas id="pdf-canvas"></canvas>
+  </div>
+
+  <video id="webcam-video" autoplay playsinline muted></video>
+
+  <script type="module" src="/viewer.js"></script>
+</body>
+</html>

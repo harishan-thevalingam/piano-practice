@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Library - Piano Practice Manager</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="/index.html" class="active">Library</a>
+    <a href="/schedule.html">Schedule</a>
+  </nav>
+
+  <h1>Piece Library</h1>
+
+  <form class="add-form" id="add-form">
+    <input type="text" id="title" placeholder="Title" required />
+    <input type="text" id="composer" placeholder="Composer" required />
+    <input type="text" id="difficulty" placeholder="Difficulty (optional)" />
+    <select id="status">
+      <option value="to-learn">To learn</option>
+      <option value="learning">Learning</option>
+      <option value="learned">Learned</option>
+    </select>
+    <input type="file" id="pdf" accept="application/pdf" />
+    <button type="submit">Add piece</button>
+  </form>
+
+  <div class="controls">
+    <input type="text" id="filter-composer" placeholder="Filter by composer..." />
+    <select id="filter-status">
+      <option value="">All statuses</option>
+      <option value="to-learn">To learn</option>
+      <option value="learning">Learning</option>
+      <option value="learned">Learned</option>
+    </select>
+    <select id="sort-by">
+      <option value="composer">Sort: Composer</option>
+      <option value="title">Sort: Title</option>
+      <option value="status">Sort: Status</option>
+    </select>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Composer</th>
+        <th>Difficulty</th>
+        <th>Status</th>
+        <th>PDF</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="pieces-tbody"></tbody>
+  </table>
+
+  <script src="/api.js"></script>
+  <script src="/library.js"></script>
+</body>
+</html>

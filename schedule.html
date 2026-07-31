@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Schedule - Piano Practice Manager</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="/index.html">Library</a>
+    <a href="/schedule.html" class="active">Schedule</a>
+  </nav>
+
+  <h1>Practice Schedule</h1>
+
+  <form class="add-form" id="add-schedule-form">
+    <select id="piece-select"></select>
+    <select id="day-select">
+      <option>Monday</option>
+      <option>Tuesday</option>
+      <option>Wednesday</option>
+      <option>Thursday</option>
+      <option>Friday</option>
+      <option>Saturday</option>
+      <option>Sunday</option>
+    </select>
+    <button type="submit">Add to schedule</button>
+  </form>
+
+  <div id="schedule-container"></div>
+
+  <script src="/api.js"></script>
+  <script src="/schedule.js"></script>
+</body>
+</html>
